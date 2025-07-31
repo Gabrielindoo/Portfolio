@@ -31,7 +31,7 @@ function closeSidebar()
         showSidebar = true;
         toggleSidebar();
     }
-}
+} 
 
 window.addEventListener('resize', function(event) {
     if(window.innerWidth > 768 && showSidebar) 
